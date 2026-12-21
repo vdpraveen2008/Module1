@@ -13,8 +13,6 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 ~~~
-# Program to create a complex number from two integers
-
 a = int(input("Enter the real part: "))
 b = int(input("Enter the imaginary part: "))
 
@@ -26,6 +24,7 @@ print("Imaginary part:", x.imag)
 ~~~
 
 ## Output
+<img width="386" height="145" alt="750325673-b2ec4f41-0ba1-4f4f-bedc-bdbc798cd6fa" src="https://github.com/user-attachments/assets/17831a26-344f-475a-bc2d-8f6af3393783" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
