@@ -29,5 +29,7 @@ print("c:", c)
 print("d:", d)
 ~~~
 ## Output
+<img width="210" height="124" alt="750324302-65cb57f3-6f09-4da6-a4c2-0dfa4fa99d7a" src="https://github.com/user-attachments/assets/a638e153-94f0-41e9-a670-a51374ecffbb" />
+
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
