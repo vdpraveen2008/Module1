@@ -16,8 +16,6 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 ~~~
-# Program to evaluate boolean and arithmetic expressions with True and False
-
 a = 0 == True
 b = False == False
 c = True + True
