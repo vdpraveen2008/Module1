@@ -21,6 +21,7 @@ else:
     print("ODD")
 ~~~
 ## Output
+<img width="232" height="75" alt="750323475-549cfcf2-d0d8-4395-a5a3-6d1c534fa519" src="https://github.com/user-attachments/assets/77d54b74-4a3c-400e-8e18-9cdbed3a82f9" />
 
 ## Result
 Successfully wrote a Python program to check whether the given number is even or odd using if...else statements
